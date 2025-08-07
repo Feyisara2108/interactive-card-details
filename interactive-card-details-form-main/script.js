@@ -12,8 +12,8 @@ const cardCvcDisplay = document.querySelector(".card-cvc");
 
 // Helper to format card number
 function formatCardNumber(value) {
-  return value.replace(/\D/g, "") // Remove non-digits
-              .replace(/(.{4})/g, "$1 ") // Add space every 4 digits
+  return value.replace(/\D/g, "") 
+              .replace(/(.{4})/g, "$1 ") 
               .trim();
 }
 
